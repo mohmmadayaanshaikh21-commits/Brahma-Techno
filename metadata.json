@@ -1,0 +1,6 @@
+{
+  "name": "BRAHMA TECHNO — Laptops, Computers & IT Solutions",
+  "description": "BRAHMA TECHNO website and inventory portal for laptops, refurbished laptops, desktop computers, computer accessories, and IT solutions in Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

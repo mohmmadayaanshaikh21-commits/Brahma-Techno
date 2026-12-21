@@ -1,0 +1,608 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Preserved Original Theme: Navy + Electric Blue */
+:root,
+[data-theme="navy-blue"] {
+  --bt-canvas: #F8FAFC;
+  --bt-section-alt: #FFFFFF;
+  --bt-section-white: #F8FAFC;
+  --bt-section-lavender: #FFFFFF;
+  --bt-category-card-bg: #FFFFFF;
+  --bt-category-card-hover-bg: #FFFFFF;
+  --bt-tile-bg: #F8FAFC;
+  --bt-surface-subtle: #F1F5F9;
+  --bt-surface-subtle-hover: #E2E8F0;
+  --bt-segmented-bg: rgba(226, 232, 240, 0.7);
+  --bt-border: #E2E8F0;
+  --bt-dark: #0B1528;
+  --bt-dark-hover: #162744;
+  --bt-dark-elevated: #111F38;
+  --bt-dark-border: #1E293B;
+  --bt-hero-bg: #0B1528;
+  --bt-hero-card-bg: #111F38;
+  --bt-hero-border: #1E293B;
+  --bt-hero-subtext: #CBD5E1;
+  --bt-why-bg: #FFFFFF;
+  --bt-why-border: #E2E8F0;
+  --bt-why-heading: #0B1528;
+  --bt-why-title: #0F172A;
+  --bt-why-text: #475569;
+  --bt-why-tile-bg: transparent;
+  --bt-why-tile-border: transparent;
+  --bt-why-icon-bg: #0B1528;
+  --bt-why-icon-text: #FFFFFF;
+  --bt-contact-band-bg: #F8FAFC;
+  --bt-contact-panel-bg: #0B1528;
+  --bt-contact-card-bg: rgba(255, 255, 255, 0.05);
+  --bt-footer-bg: #0B1528;
+  --bt-footer-border: #1E293B;
+  --bt-primary: #0B1528;
+  --bt-primary-hover: #162744;
+  --bt-heading: #0B1528;
+  --bt-ink: #0F172A;
+  --bt-accent: #2563EB;
+  --bt-accent-hover: #1D4ED8;
+  --bt-accent-ink: #FFFFFF;
+  --bt-interactive: #2563EB;
+  --bt-interactive-hover: #1D4ED8;
+  --bt-nav-active-border: #2563EB;
+  --bt-focus-ring: #2563EB;
+  --bt-icon-chip-bg: #F1F5F9;
+  --bt-icon-chip-text: #0B1528;
+  --bt-icon-chip-hover-bg: #2563EB;
+  --bt-icon-chip-hover-text: #FFFFFF;
+  --bt-dark-accent-text: #93C5FD;
+  --bt-dark-link-text: #93C5FD;
+  --bt-dark-link-hover: #FFFFFF;
+  --bt-selection-bg: #2563EB;
+  --bt-selection-text: #FFFFFF;
+  --bt-decor-accent: #1E293B;
+  --bt-feature-icon-text: #FFFFFF;
+  --bt-gold: #2563EB;
+  --bt-gold-soft: rgba(37, 99, 235, 0.14);
+}
+
+/* Preserved Alternative Theme: Royal Purple + Electric Yellow */
+[data-theme="purple-yellow"] {
+  --bt-canvas: #F5F1FC;
+  --bt-section-alt: #FFFFFF;
+  --bt-section-white: #F5F1FC;
+  --bt-section-lavender: #FFFFFF;
+  --bt-category-card-bg: #FFFFFF;
+  --bt-category-card-hover-bg: #FFFFFF;
+  --bt-tile-bg: #F5F1FC;
+  --bt-surface-subtle: #F5F1FC;
+  --bt-surface-subtle-hover: #EAE2FA;
+  --bt-segmented-bg: #EAE2FA;
+  --bt-border: #E4DCF4;
+  --bt-dark: #171522;
+  --bt-dark-hover: #242034;
+  --bt-dark-elevated: #211E31;
+  --bt-dark-border: #2D2942;
+  --bt-hero-bg: #171522;
+  --bt-hero-card-bg: #211E31;
+  --bt-hero-border: #2D2942;
+  --bt-hero-subtext: #CBD5E1;
+  --bt-why-bg: #FFFFFF;
+  --bt-why-border: #E4DCF4;
+  --bt-why-heading: #5425A8;
+  --bt-why-title: #171522;
+  --bt-why-text: #475569;
+  --bt-why-tile-bg: transparent;
+  --bt-why-tile-border: transparent;
+  --bt-why-icon-bg: #5425A8;
+  --bt-why-icon-text: #FFC928;
+  --bt-contact-band-bg: #F5F1FC;
+  --bt-contact-panel-bg: #171522;
+  --bt-contact-card-bg: rgba(255, 255, 255, 0.05);
+  --bt-footer-bg: #171522;
+  --bt-footer-border: #2D2942;
+  --bt-primary: #5425A8;
+  --bt-primary-hover: #431D8A;
+  --bt-heading: #5425A8;
+  --bt-ink: #171522;
+  --bt-accent: #FFC928;
+  --bt-accent-hover: #F0B916;
+  --bt-accent-ink: #171522;
+  --bt-interactive: #5425A8;
+  --bt-interactive-hover: #431D8A;
+  --bt-nav-active-border: #5425A8;
+  --bt-focus-ring: #5425A8;
+  --bt-icon-chip-bg: #F5F1FC;
+  --bt-icon-chip-text: #5425A8;
+  --bt-icon-chip-hover-bg: #5425A8;
+  --bt-icon-chip-hover-text: #FFC928;
+  --bt-dark-accent-text: #FFC928;
+  --bt-dark-link-text: #E9DDFC;
+  --bt-dark-link-hover: #FFC928;
+  --bt-selection-bg: #FFC928;
+  --bt-selection-text: #171522;
+  --bt-decor-accent: #FFC928;
+  --bt-feature-icon-text: #FFC928;
+  --bt-gold: #FFC928;
+  --bt-gold-soft: rgba(255, 201, 40, 0.18);
+}
+
+/* Active Design System: Mixed Royal Purple + Champagne Gold + White + Lavender Mist + Deep Plum */
+[data-theme="purple-gold"] {
+  --bt-canvas: #FFFFFF;
+  --bt-section-alt: #F7F4FB;
+  --bt-section-white: #FFFFFF;
+  --bt-section-lavender: #F7F4FB;
+  --bt-category-card-bg: #F7F4FB;
+  --bt-category-card-hover-bg: #FFFFFF;
+  --bt-tile-bg: #FFFFFF;
+  --bt-surface-subtle: #F7F4FB;
+  --bt-surface-subtle-hover: #E9E3F2;
+  --bt-segmented-bg: #E9E3F2;
+  --bt-border: #E9E3F2;
+  --bt-dark: #30204B;
+  --bt-dark-hover: #432477;
+  --bt-dark-elevated: #3B275D;
+  --bt-dark-border: rgba(221, 187, 98, 0.28);
+  --bt-hero-bg: #432477;
+  --bt-hero-card-bg: #30204B;
+  --bt-hero-border: rgba(221, 187, 98, 0.36);
+  --bt-hero-subtext: #EBE5F5;
+  --bt-why-bg: #432477;
+  --bt-why-border: rgba(221, 187, 98, 0.22);
+  --bt-why-heading: #FFFFFF;
+  --bt-why-title: #FFFFFF;
+  --bt-why-text: #E9E3F2;
+  --bt-why-tile-bg: rgba(48, 32, 75, 0.45);
+  --bt-why-tile-border: rgba(221, 187, 98, 0.24);
+  --bt-why-icon-bg: rgba(221, 187, 98, 0.16);
+  --bt-why-icon-text: #DDBB62;
+  --bt-contact-band-bg: #F7F4FB;
+  --bt-contact-panel-bg: #432477;
+  --bt-contact-card-bg: #30204B;
+  --bt-footer-bg: #30204B;
+  --bt-footer-border: rgba(221, 187, 98, 0.24);
+  --bt-primary: #432477;
+  --bt-primary-hover: #30204B;
+  --bt-heading: #432477;
+  --bt-ink: #30204B;
+  --bt-accent: #DDBB62;
+  --bt-accent-hover: #CDA748;
+  --bt-accent-ink: #30204B;
+  --bt-interactive: #432477;
+  --bt-interactive-hover: #30204B;
+  --bt-nav-active-border: #DDBB62;
+  --bt-focus-ring: #432477;
+  --bt-icon-chip-bg: #FFFFFF;
+  --bt-icon-chip-text: #432477;
+  --bt-icon-chip-hover-bg: #432477;
+  --bt-icon-chip-hover-text: #DDBB62;
+  --bt-dark-accent-text: #DDBB62;
+  --bt-dark-link-text: #F7F4FB;
+  --bt-dark-link-hover: #DDBB62;
+  --bt-selection-bg: #DDBB62;
+  --bt-selection-text: #30204B;
+  --bt-decor-accent: #DDBB62;
+  --bt-feature-icon-text: #DDBB62;
+  --bt-gold: #DDBB62;
+  --bt-gold-soft: rgba(221, 187, 98, 0.22);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Lightweight Modern Animation System (compositor-friendly, 200-500ms) */
+@keyframes bt-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bt-hero-media {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes bt-page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bt-gradient-drift {
+  0% {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(2%, 1.5%, 0) scale(1.03);
+  }
+  100% {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+}
+
+.bt-hero-enter {
+  animation: bt-fade-up 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.bt-hero-enter-delay-1 {
+  animation: bt-fade-up 440ms cubic-bezier(0.16, 1, 0.3, 1) 80ms both;
+}
+
+.bt-hero-enter-delay-2 {
+  animation: bt-fade-up 460ms cubic-bezier(0.16, 1, 0.3, 1) 150ms both;
+}
+
+.bt-hero-media-enter {
+  animation: bt-hero-media 520ms cubic-bezier(0.16, 1, 0.3, 1) 100ms both;
+}
+
+.bt-page-enter {
+  animation: bt-page-enter 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+[data-theme="purple-gold"] .bt-hero-gradient,
+[data-theme="purple-gold"] .bt-why-gradient {
+  position: relative;
+  overflow: hidden;
+  background-color: #432477;
+}
+
+[data-theme="purple-gold"] .bt-hero-gradient > *,
+[data-theme="purple-gold"] .bt-why-gradient > * {
+  position: relative;
+  z-index: 1;
+}
+
+[data-theme="purple-gold"] .bt-hero-gradient::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 20% 24%, rgba(221, 187, 98, 0.16), transparent 44%),
+    radial-gradient(circle at 82% 76%, rgba(48, 32, 75, 0.72), transparent 52%);
+  will-change: transform;
+  animation: bt-gradient-drift 16s ease-in-out infinite;
+}
+
+[data-theme="purple-gold"] .bt-why-gradient::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 86% 20%, rgba(221, 187, 98, 0.14), transparent 42%),
+    radial-gradient(circle at 14% 84%, rgba(48, 32, 75, 0.58), transparent 48%);
+  will-change: transform;
+  animation: bt-gradient-drift 18s ease-in-out infinite;
+}
+
+/* Scroll-triggered reveal (executes once) */
+.bt-reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 380ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 380ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bt-reveal.bt-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered card appearance inside visible reveal containers */
+.bt-stagger-item {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 360ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 360ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 260ms ease,
+    border-color 220ms ease,
+    background-color 220ms ease;
+  transition-delay: calc(min(var(--bt-stagger-idx, 0), 8) * 55ms);
+}
+
+.bt-reveal-visible .bt-stagger-item,
+.bt-stagger-ready .bt-stagger-item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Navigation animated underline */
+.bt-nav-link {
+  position: relative;
+}
+
+.bt-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  border-radius: 9999px;
+  background-color: var(--bt-nav-active-border);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bt-nav-link:hover::after,
+.bt-nav-link[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+/* Interactive button & card micro-motion (200-300ms) */
+.bt-btn {
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease,
+    color 220ms ease,
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms ease;
+}
+
+.bt-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.bt-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.bt-card-hover {
+  transition:
+    transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 280ms ease,
+    border-color 220ms ease,
+    background-color 220ms ease;
+}
+
+.bt-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -10px rgba(48, 32, 75, 0.16);
+}
+
+@keyframes bt-modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes bt-gallery-fade {
+  from {
+    opacity: 0.4;
+    transform: scale(1.015);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.bt-modal-enter {
+  animation: bt-modal-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.bt-gallery-fade {
+  animation: bt-gallery-fade 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes bt-slide-swap {
+  from {
+    opacity: 0.78;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bt-slide-swap {
+  animation: bt-slide-swap 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.bt-admin-fade {
+  animation: bt-page-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Amazon-style Dual-Panel Horizontal Product Page Transitions */
+@keyframes bt-pdp-enter-forward {
+  from {
+    opacity: 0.35;
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bt-pdp-exit-forward {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    opacity: 0.25;
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+@keyframes bt-pdp-enter-back {
+  from {
+    opacity: 0.35;
+    transform: translate3d(-100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bt-pdp-exit-back {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    opacity: 0.25;
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.bt-pdp-stage {
+  position: relative;
+  overflow-x: clip;
+  width: 100%;
+}
+
+.bt-pdp-panel-enter-forward {
+  will-change: transform, opacity;
+  animation: bt-pdp-enter-forward 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.bt-pdp-panel-exit-forward {
+  will-change: transform, opacity;
+  animation: bt-pdp-exit-forward 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.bt-pdp-panel-enter-back {
+  will-change: transform, opacity;
+  animation: bt-pdp-enter-back 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.bt-pdp-panel-exit-back {
+  will-change: transform, opacity;
+  animation: bt-pdp-exit-back 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Smooth CSS Grid Accordion for Collapsible Technical Specifications */
+.bt-specs-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 340ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 260ms ease;
+}
+
+.bt-specs-collapse[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.bt-specs-collapse-inner {
+  overflow: hidden;
+}
+
+/* Soft horizontal fade for PDP gallery slide changes */
+@keyframes bt-gallery-slide-next {
+  from {
+    opacity: 0.55;
+    transform: translate3d(18px, 0, 0) scale(1.01);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes bt-gallery-slide-prev {
+  from {
+    opacity: 0.55;
+    transform: translate3d(-18px, 0, 0) scale(1.01);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.bt-gallery-slide-next {
+  animation: bt-gallery-slide-next 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.bt-gallery-slide-prev {
+  animation: bt-gallery-slide-prev 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Subtle horizontal fade for PDP detail block entrance */
+@keyframes bt-pdp-soft-in {
+  from {
+    opacity: 0.65;
+    transform: translate3d(8px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.bt-pdp-soft-in {
+  animation: bt-pdp-soft-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .bt-reveal,
+  .bt-stagger-item {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .bt-specs-collapse {
+    transition: none !important;
+  }
+}
